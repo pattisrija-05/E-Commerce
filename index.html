@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Store - Premium Shop & Beyond</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">NexGen</a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Catalog</a></li>
+                <li><a href="wishlist.html">Wishlist (<span id="wishlist-count">0</span>)</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="login.html" id="auth-link">Sign In</a></li>
+                <li>
+                    <button id="theme-toggle-btn" class="theme-toggle">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="home-badge">
+                <span class="home-badge-icon">⚡</span>
+                <span class="home-badge-text">NexGen Store</span>
+            </div>
+            <h1>Experience The Future of Retail</h1>
+            <p id="hero-welcome">Elevate your lifestyle with our exclusive, hand-picked collection of premium tech, gaming gear, and modern wearables. Redefine what's possible.</p>
+            <a href="products.html" class="btn btn-primary">Explore Catalog</a>
+        </section>
+
+        <section class="feature-icons">
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Fast Delivery</h3>
+                <p>Get your orders delivered quickly with premium shipping options.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Payments</h3>
+                <p>Pay safely with trusted gateways and easy checkout.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3>Top Brands</h3>
+                <p>Shop leading labels and latest collections in one place.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>24/7 Support</h3>
+                <p>We're here to help anytime you need assistance.</p>
+            </div>
+        </section>
+
+        <h2 class="section-title">Trending Now</h2>
+        <!-- The products will be injected here automatically by app.js -->
+        <div id="home-product-grid" class="product-grid"></div>
+        
+        <div class="text-center mt-2" style="margin-top: 4rem;">
+            <a href="products.html" class="btn btn-primary" style="padding: 1rem 3rem;">View All 50+ Items</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NexGen Premium Store. Built for the modern web.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

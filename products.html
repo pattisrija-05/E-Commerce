@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog - NexGen Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">NexGen</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Catalog</a></li>
+                <li><a href="wishlist.html">Wishlist (<span id="wishlist-count">0</span>)</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="login.html" id="auth-link">Sign In</a></li>
+                <li>
+                    <button id="theme-toggle-btn" class="theme-toggle">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">The Complete Collection</h2>
+        
+        <div class="category-filter">
+            <button class="filter-btn active" data-category="All">All Categories</button>
+            <button class="filter-btn" data-category="Computers">Computers</button>
+            <button class="filter-btn" data-category="Gaming">Gaming</button>
+            <button class="filter-btn" data-category="Wearables">Wearables</button>
+            <button class="filter-btn" data-category="Footwear">Footwear</button>
+            <button class="filter-btn" data-category="Men's Clothing">Men's Clothing</button>
+        </div>
+
+        <!-- The 70 products will be injected here automatically by app.js -->
+        <div id="all-product-grid" class="product-grid"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NexGen Premium Store. Built for the modern web.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
